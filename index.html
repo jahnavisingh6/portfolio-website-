@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jahnavi Singh | Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio website for Jahnavi Singh, featuring projects, experience, and contact information."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="cursor-fx" aria-hidden="true">
+      <canvas class="cursor-fx-canvas"></canvas>
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="#top">Jahnavi Singh</a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#work">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top" class="page">
+      <section class="hero reveal" id="hero">
+        <div class="hero-copy">
+          <p class="kicker">Data Science and AI</p>
+          <h1 class="hero-title">Jahnavi Singh</h1>
+          <p class="hero-text">
+            I build intelligent systems across machine learning, recommendation
+            models, analytics, and database design, with a focus on practical
+            products that turn complex data into useful experiences.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#work">View My Projects</a>
+            <a class="button button-secondary" href="#experience">My Experience</a>
+          </div>
+          <div class="hero-meta">
+            <span>Data Analytics</span>
+            <span>Data Science</span>
+            <span>Machine Learning</span>
+            <span>Software Development</span>
+          </div>
+        </div>
+
+        <aside class="hero-media" aria-label="Profile and gallery">
+          <div class="hero-gallery-card">
+            <div class="gallery-main">
+              <div class="gallery-slide is-active" data-slide="0">
+                <img
+                  src="./images/hero-1.jpg"
+                  alt="Portrait of Jahnavi Singh"
+                />
+              </div>
+              <div class="gallery-slide" data-slide="1">
+                <img
+                  src="./images/hero-2.JPG"
+                  alt="Portrait of Jahnavi Singh"
+                />
+              </div>
+              <div class="gallery-slide" data-slide="2">
+                <img
+                  src="./images/hero-3.JPG"
+                  alt="Portrait of Jahnavi Singh"
+                />
+              </div>
+            </div>
+          </div>
+          <div class="hero-floating-card">
+            <p class="floating-label">Reach Me</p>
+            <p class="floating-email">jahnvisingh6@gmail.com</p>
+            <p class="floating-copy">(602) 574-3737</p>
+          </div>
+        </aside>
+      </section>
+
+      <section class="section reveal" id="work">
+        <div class="section-heading">
+          <p class="kicker">Projects</p>
+          <h2>Selected projects across AI, analytics, and intelligent systems.</h2>
+        </div>
+
+        <div class="project-list">
+          <article class="project-card">
+            <div class="project-image">
+              <img src="./images/project-1.jpg" alt="AI-Powered Resume Optimization Tool preview" />
+            </div>
+            <div class="project-body">
+              <h3>AI-Powered Resume Optimization Tool</h3>
+              <p>
+                Built an AI-powered resume analysis tool that compares resumes
+                against job descriptions to generate match scores and targeted
+                improvement suggestions.
+              </p>
+              <p class="project-stack">Python / Flask / spaCy / PyResparser / scikit-learn / PostgreSQL / OpenAI API</p>
+              <p class="project-skill-note">Skills: NLP, semantic matching, resume parsing, backend development, AI-assisted feedback systems.</p>
+              <div class="project-links">
+                <a href="https://github.com/jahnavisingh6/ai-resume-optimizer" target="_blank" rel="noreferrer">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image alt-tone">
+              <img src="./images/project-2.jpg" alt="College Similarity Recommendation System preview" />
+            </div>
+            <div class="project-body">
+              <h3>College Similarity Recommendation System</h3>
+              <p>
+                Developed a similarity-based recommendation system for U.S.
+                universities using weighted cosine similarity across a dataset
+                of more than 1,100 institutions.
+              </p>
+              <p class="project-stack">Next.js / React / TypeScript / Data Analysis</p>
+              <p class="project-skill-note">Skills: recommendation systems, cosine similarity, feature engineering, TypeScript, frontend data products.</p>
+              <div class="project-links">
+                <a href="https://github.com/jahnavisingh6/school-similarity-model" target="_blank" rel="noreferrer">GitHub</a>
+                <a href="https://school-similarity-model.vercel.app/" target="_blank" rel="noreferrer">Live Site</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image soft-tone">
+              <img src="./images/project-3.jpeg" alt="Coffee Shop Sales Dashboard preview" />
+            </div>
+            <div class="project-body">
+              <h3>Coffee Shop Sales Data Analysis &amp; Dashboard</h3>
+              <p>
+                Analyzed more than 149,000 coffee shop transactions and built
+                interactive dashboards to identify revenue drivers, product
+                trends, and regional performance patterns.
+              </p>
+              <p class="project-stack">Tableau / Power BI / Tableau Prep Builder / Excel</p>
+              <p class="project-skill-note">Skills: business intelligence, dashboard design, KPI analysis, storytelling with data, reporting.</p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image">
+              <img src="./images/project-4.jpeg" alt="Hotel Reservation System Database preview" />
+            </div>
+            <div class="project-body">
+              <h3>Hotel Reservation System Database</h3>
+              <p>
+                Built a fully relational hotel reservation database with
+                backend automation for bookings, payments, guest services, and
+                operational reporting.
+              </p>
+              <p class="project-stack">PostgreSQL / SQL / Database Design</p>
+              <p class="project-skill-note">Fall 2023. Skills: relational schema design, stored procedures, triggers, database automation, reporting queries.</p>
+              <ul class="experience-points">
+                <li>Designed a multi-table schema to manage rooms, customers, bookings, payments, and services.</li>
+                <li>Developed stored procedures for automated operations including booking updates, check-ins, and cancellations.</li>
+                <li>Created triggers to auto-calculate revenue and room occupancy rates.</li>
+                <li>Optimized queries for real-time reporting on revenue, occupancy, and guest history.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section reveal" id="experience">
+        <div class="section-heading">
+          <p class="kicker">Experience</p>
+          <h2>Internships and hands-on technical work across AI, automation, and infrastructure.</h2>
+        </div>
+
+        <div class="experience-list">
+          <article class="experience-card">
+            <p class="experience-date">Nov 2025 - Present</p>
+            <div class="experience-body">
+              <h3>Handshake AI | AI Research Fellow</h3>
+              <p class="experience-location">San Francisco, CA (Remote)</p>
+              <p>
+                Working on LLM evaluation and model analysis across technical
+                domains.
+              </p>
+              <ul class="experience-points">
+                <li>
+                  Evaluated LLM-generated outputs for reasoning accuracy, code
+                  correctness, and overall response quality.
+                </li>
+                <li>
+                  Produced structured evaluation datasets identifying
+                  hallucinations, reasoning failures, and model weaknesses.
+                </li>
+                <li>
+                  Analyzed AI-generated responses to improve model reliability
+                  and alignment through systematic evaluation.
+                </li>
+              </ul>
+              <p class="experience-skill-note">Skills: LLM evaluation, model analysis, dataset creation, reasoning assessment, AI reliability.</p>
+            </div>
+          </article>
+
+          <article class="experience-card">
+            <p class="experience-date">January 2023 - July 2023</p>
+            <div class="experience-body">
+              <h3>AI4M Technology Pvt. Ltd. | Software Engineering Intern</h3>
+              <p class="experience-location">Pune, India</p>
+              <p>
+                Focused on computer vision, automation, deep learning, real-time
+                systems, AWS, PostgreSQL, and embedded hardware.
+              </p>
+              <ul class="experience-points">
+                <li>
+                  Online Coating Weight Estimation System (OCWES): built a
+                  Python-based automation pipeline for coating reports using
+                  fpdf, then integrated AWS S3 and Lambda for secure storage
+                  and automated email alerts.
+                </li>
+                <li>
+                  OCWES: developed and optimized a PostgreSQL schema for
+                  storing, retrieving, and querying coating-weight data for
+                  each batch.
+                </li>
+                <li>
+                  OCWES: used PyTorch, OpenCV, and NumPy to preprocess
+                  spectroscopic images and trained a regression-based CNN to
+                  estimate continuous coating weights from visual input.
+                </li>
+                <li>
+                  OCWES: worked with Raspberry Pi and Tinker Boards for
+                  high-speed data collection, calibration, and real-time
+                  scientific data acquisition.
+                </li>
+                <li>
+                  Automated Surface Inspection: designed a real-time video
+                  processing pipeline using segmentation models, ROI extraction,
+                  image enhancement, Kafka streaming, ZeroMQ messaging, and
+                  laser-based point cloud creation.
+                </li>
+                <li>
+                  Impact: reduced manual QA effort by over 70% in OCWES and
+                  improved defect detection accuracy by 75% in automated
+                  surface inspection.
+                </li>
+              </ul>
+              <p class="experience-skill-note">Skills: PyTorch, OpenCV, AWS, PostgreSQL, Kafka, ZeroMQ, embedded systems, automation.</p>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <section class="section reveal" id="education">
+        <div class="section-heading">
+          <p class="kicker">Education</p>
+          <h2>Academic foundation in information systems, analytics, and engineering.</h2>
+        </div>
+
+        <div class="education-list">
+          <article class="education-card">
+            <p class="education-date">Completed 2025</p>
+            <div class="education-body">
+              <h3>Arizona State University</h3>
+              <p class="education-location">Tempe, AZ</p>
+              <p>Master of Science in Information Technology (Information Systems Management)</p>
+            </div>
+          </article>
+
+          <article class="education-card">
+            <p class="education-date">Completed 2023</p>
+            <div class="education-body">
+              <h3>Symbiosis Institute of Technology</h3>
+              <p class="education-location">Pune, India</p>
+              <p>B.Tech. in Electronics &amp; Telecommunications</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="coursework-block">
+          <p class="coursework-label">Relevant Coursework</p>
+          <div class="coursework-list">
+            <span>Advanced Big Data Analytics &amp; AI</span>
+            <span>Analyzing Big Data</span>
+            <span>Natural Language Processing</span>
+            <span>Cloud Architecture</span>
+            <span>Data Visualization &amp; Reporting</span>
+            <span>Advanced DBMS</span>
+            <span>Information Systems Development</span>
+            <span>Advanced Computer Architecture</span>
+            <span>Advanced Cyber Security</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-split reveal" id="about">
+        <div class="section-heading">
+          <p class="kicker">About Me</p>
+          <h2>Data scientist and AI engineer passionate about turning ideas into real-world systems.</h2>
+        </div>
+
+        <div class="about-layout">
+          <div class="about-copy">
+            <p>
+              I’m a passionate Data Scientist and AI Engineer with a strong
+              foundation in machine learning, computer vision, cloud systems,
+              and data engineering. I enjoy creating solutions that connect
+              data, intelligence, and practical real-world applications.
+            </p>
+            <p>
+              My work spans AI evaluation, automation, analytics, and backend
+              systems, and I care deeply about building products that are not
+              only technically strong but also clear, useful, and scalable.
+            </p>
+          </div>
+
+          <div class="about-panel">
+            <h3>Core Skills</h3>
+            <ul class="skill-list">
+              <li>AI and Machine Learning</li>
+              <li>Cloud Systems and Infrastructure</li>
+              <li>Data Engineering and Analytics</li>
+              <li>Computer Vision and Automation</li>
+              <li>Frontend and Product-Focused Development</li>
+              <li>PostgreSQL, Python, OpenCV, PyTorch</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reveal" id="contact">
+        <div class="section-heading">
+          <p class="kicker">Contact</p>
+          <h2>Let’s connect for internships, projects, or collaborations.</h2>
+        </div>
+
+        <div class="contact-box">
+          <p>
+            Reach out for internships, collaborations, or software engineering
+            opportunities.
+          </p>
+          <div class="contact-links">
+            <a href="mailto:jahnvisingh6@gmail.com">jahnvisingh6@gmail.com</a>
+            <a href="https://www.linkedin.com/in/jahnavisingh6/" target="_blank" rel="noreferrer">LinkedIn</a>
+            <a href="tel:+16025743737">+1 602-574-3737</a>
+            <a href="/Users/jahnavisingh/Desktop/untitled%20folder/Jahnavi_Singh_Resume.pdf">Resume</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
